@@ -43,7 +43,7 @@ Before running this tool, ensure you have the following core dependencies instal
 
 Clone the repository and navigate into the project directory:
 ```bash
-git clone [https://github.com/yourusername/audiomirror-converter.git](https://github.com/yourusername/audiomirror-converter.git)
+git clone [https://github.com/aduartem/audiomirror-converter.git](https://github.com/aduartem/audiomirror-converter.git)
 cd audiomirror-converter
 ```
 
